@@ -37,3 +37,7 @@ This effort was initiated to achieve several goals:
 - Simplification of code.
 - Added unit tests.
 - Added a .Net Maui example.
+
+## Requirements
+
+Version 0.8.0 requires .NET 11 and its default C# 15 language version. Version 0.7.0 is the final .NET 10 version and is no longer maintained. Build the complete solution in Release configuration to generate and copy the NuGet package.
