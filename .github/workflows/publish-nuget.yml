@@ -20,10 +20,10 @@ jobs:
 
       - uses: actions/setup-dotnet@v5
         with:
-          dotnet-version: '10.0.x'
+          dotnet-version: '11.0.x'
 
       - name: Test
-        run: dotnet test "src/Unit Tests/UnitTests.csproj" --configuration Release -p:SkipLocalNuGetCopy=true
+        run: dotnet run --project "src/Unit Tests/UnitTests.csproj" --configuration Release -p:SkipLocalNuGetCopy=true
 
       - name: Pack
         run: dotnet pack src/Library/DigitalProduction.CommandLine.csproj --configuration Release --output artifacts -p:GeneratePackageOnBuild=false -p:SkipLocalNuGetCopy=true
